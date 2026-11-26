@@ -27,6 +27,15 @@
       "package": "",
       "link": "https://t.me/my_dad_raaj",
       "date": "2026-11-07T09:00:00Z"
+    },
+    {
+      "id": "2026-11-26-01",
+      "type": "new_app",
+      "title": "New app: Music Player",
+      "message": "Now available in the store.",
+      "package": "musicplayer.musicapps.music.mp3player",
+      "link": "",
+      "date": "2026-11-26T15:00:00Z"
     }
   ]
 }
