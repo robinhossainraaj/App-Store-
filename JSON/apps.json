@@ -36,6 +36,21 @@
       "apkUrl": "https://github.com/USER/REPO/releases/download/tools-v1.0.0/tools.apk",
       "sizeMB": 8.7,
       "updatedAt": "2026-11-06"
+    },
+    {
+      "name": "Music Player",
+      "package": "musicplayer.musicapps.music.mp3player",
+      "icon": "https://raw.githubusercontent.com/robinhossainraaj/App-Store-/refs/heads/main/Icons/music_player.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/robinhossainraaj/App-Store-/refs/heads/main/shots/music1.png",
+        "https://raw.githubusercontent.com/robinhossainraaj/App-Store-/refs/heads/main/shots/music2.png"
+      ],
+      "description": "A feature-rich offline music player with equalizer, playlists, lyrics support, and a clean interface for enjoying your local music library.",
+      "versionName": "4.5.1.191",
+      "versionCode": 191,
+      "apkUrl": "https://github.com/robinhossainraaj/App-Store-/releases/download/music-player-v4.5.1.191/music-player.apk",
+      "sizeMB": 33.6,
+      "updatedAt": "2026-11-26"
     }
   ]
 }
